@@ -11,6 +11,8 @@ ROUTES = ['', 'folio', 'multi-agent', 'multi-agent/tests', 'blog',
           'story', 'the-long-table', 'impressum', 'folio/import-spec']
 PAGES = [ROOT / route / name for route in ROUTES for name in ['index.html', 'en.html']]
 
+PAGES += [ROOT/'minesweeper/index.html', *sorted((ROOT/'minesweeper/faelle').glob('*/index.html'))]
+
 class Page(HTMLParser):
     def __init__(self, text):
         super().__init__()

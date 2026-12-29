@@ -20,12 +20,13 @@ experiments; the blog tells the story behind the tools.
 | `/blog/lokale-modelle-2026-10/` | October local model comparison and aggregates |
 | `/blog/folio-wissen-pruefen/` | Recertification case, memory extensions and bounded synthetic test |
 | `/blog/inkling-2-mini-lokaler-test/` | Inkling, Qwen and GLM: curated real mail aggregates and source-checking limits |
+| `/minesweeper/` | Science Minesweeper in German, with three reproducible case studies |
 | `/story/`             | Original illustrated history, retained as an archive |
 | `/the-long-table/`    | Original session entries, unchanged                  |
 | `/folio/import-spec/` | Rendered canonical import format                     |
 | `/impressum/`         | Legal notice and privacy information                 |
 
-Every page has an English version at `en.html` in the same directory. The header
+Science Minesweeper is a standalone German site. Every other page has an English version at `en.html` in the same directory. The header
 links to the equivalent page. All routes share local fonts, blue design tokens,
 light/dark display settings, keyboard navigation and a native image viewer.
 The original Beacon is unchanged.

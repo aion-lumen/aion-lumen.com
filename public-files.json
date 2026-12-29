@@ -320,6 +320,41 @@
     "sha256": "e631e12ca769500b3eb39a6a508b19f3de9cecfc0cefa8b626c0546a9c277091"
   },
   {
+    "file": "minesweeper/faelle/2026_12_24_fall5_polaron_openpi/index.html",
+    "bytes": 52841,
+    "sha256": "7bf96540d71dd411998583d6add7b80a77dd68bb4e859189d057d8b3ebb655ac"
+  },
+  {
+    "file": "minesweeper/faelle/2026_12_25_fall9_csp_dealloying/index.html",
+    "bytes": 43136,
+    "sha256": "49a3f51f957e5b721bb2df28ca9ae5817d9e0853a70319dab61671b75892aa2e"
+  },
+  {
+    "file": "minesweeper/faelle/2026_12_26_fall3_openpi_qfi/index.html",
+    "bytes": 51198,
+    "sha256": "00ae4e3d3431be2932a9ff2806e959bb142a8d1ff11dee97d1466698beee9fa1"
+  },
+  {
+    "file": "minesweeper/index.html",
+    "bytes": 180147,
+    "sha256": "06f57ca7e4f2a8b1a2e6cb66bc873211d1edcc045ff4ab0b3a4b98a078031bda"
+  },
+  {
+    "file": "minesweeper/scripts/2026_12_24_fall5_polaron_openpi/verify_fall5.py",
+    "bytes": 65735,
+    "sha256": "2b1e19624369d91522f8f4b4f99a1d0e30cd89418641d0fb2f0b0c59ab0fa251"
+  },
+  {
+    "file": "minesweeper/scripts/2026_12_25_fall9_csp_dealloying/verify_fall9.py",
+    "bytes": 7323,
+    "sha256": "d3531defff11ea7f39a078c4a317d599d33355efb00c0b10c10c2fe8ee9e4a8a"
+  },
+  {
+    "file": "minesweeper/scripts/2026_12_26_fall3_openpi_qfi/verify_fall3_openpi_qfi.py",
+    "bytes": 39732,
+    "sha256": "bb3a6ea204d425d5905440102c5a179f063fe2c58f8c2275668c7e5076ecd4f0"
+  },
+  {
     "file": "multi-agent/en.html",
     "bytes": 12216,
     "sha256": "4e915bb8b0ca99284198ef6affe8f9f3172996e874d2b92949169af8d7353794"
