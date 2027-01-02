@@ -2,7 +2,7 @@
 <!-- science-minesweeper:static -->
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Science Minesweeper · Aion Lumen</title>
-<meta name="description" content="Ideen aus zwei Forschungsgebieten im Test. Entdecke anschauliche Beispiele und rechne die Ergebnisse selbst nach.">
+<meta name="description" content="Ideen aus zwei Forschungsgebieten im Test. Entdecke anschauliche Beispiele und rechne die Ergebnisse selbst nach."><link rel="alternate" hreflang="de" href="index.html"><link rel="alternate" hreflang="en" href="en/index.html">
 <meta name="color-scheme" content="dark"><meta name="referrer" content="no-referrer">
 <meta name="robots" content="index,follow"><link rel="icon" href="data:,">
 <style>:root {
@@ -366,11 +366,59 @@ td,th{padding:7px 4px;border-bottom:1px solid var(--line)}
  .ising .back{margin-bottom:16px}
 }
 @media(max-width:380px){.ratios button{font-size:13px}.duo figcaption{font-size:11px}}
+.language{float:right;font-size:14px;color:var(--muted)}
+.language a{padding:10px 2px;color:var(--gold);text-decoration:underline;text-underline-offset:4px}
+.language+.back+.eyebrow{clear:both}
+.ising .equation{font-size:1.03em;line-height:1.9;overflow-wrap:anywhere}
+html[lang=en] .ising h1{max-width:23ch}
+html[lang=en] .ising .lead{margin-bottom:28px}
+@media(max-width:400px){
+ .language,.ising .language+.back{font-size:12px}
+ html[lang=en] .detail h1{font-size:clamp(30px,9vw,36px)}
+ html[lang=en] .topline{flex-wrap:wrap;gap:4px}
+}
+.topline:has(.language){gap:16px;flex-wrap:wrap}
+.topline:has(.language) nav{margin-left:auto;margin-right:20px}
+.topline .language{border-left:1px solid var(--line);padding-left:24px}
+.case03 details h3{font-size:23px;margin:22px 0 7px}
+.case03 details p{max-width:78ch;overflow-wrap:anywhere}
+.case03 .formula{font-size:17px;padding:12px 15px;background:var(--panel);border-left:2px solid var(--blue);margin:12px 0;overflow-wrap:anywhere}
+.case03 .measurements{font-variant-numeric:tabular-nums;font-size:15px;text-align:right;margin:18px 0;table-layout:fixed}
+.measurements th:first-child{text-align:left;width:16%}
+.measurements th:nth-child(2){width:30%}
+.measurements th:last-child{width:16%}
+.measurements td:last-child,.case03 .plot :is(th,td):last-child{text-align:right;white-space:nowrap}
+.case03 .plot table{table-layout:fixed}
+.case03 .plot th:last-child{width:21%}
+.case03 .plot svg{margin-inline:auto}
+.measurements caption{text-align:left;color:var(--blue);font-weight:600;margin-bottom:6px}
+.case03 .measurements tr:last-child td{color:var(--gold)}
+.case03 ol{padding-left:22px}
+.case03 .plot td:nth-child(2){font-variant-numeric:tabular-nums}
+.case03 .plot th:first-child{width:37%}
+.case03 .lead{margin-bottom:10px}
+@media(max-width:640px){
+ .topline:has(.language){gap:0;padding-top:12px}
+ .topline:has(.language) nav{order:3;width:100%;margin:0;justify-content:space-between}
+ .topline .language{padding:0;border:0;font-size:13px}
+ .case03 .formula{font-size:15px}
+ .case03 .measurements{font-size:12px}
+ .measurements th,.measurements td{padding:8px 2px}
+ .case03 .plot table{font-size:12px}
+ .case03 .plot th:first-child{width:32%}
+ .case03 .plot td{padding:6px 2px}
+}
+@media(max-width:380px){
+ .case03 .measurements{font-size:11px}
+ .case03 .measurements :is(th,td){padding-inline:1px}
+ .case03 .back{font-size:12px}
+ html[lang=en] .filters button{font-size:10px;gap:2px}
+}
 </style></head><body id="anfang">
 <a class="skip" href="#inhalt">Zum Inhalt</a>
 <header><div class="wrap topline"><a class="logo" href="#anfang"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="translate(12 12)" stroke-width="1.2"><ellipse rx="11" ry="4.1" transform="rotate(-35)"/><ellipse rx="11" ry="4.1" transform="rotate(35)"/><ellipse rx="11" ry="4.1" transform="rotate(90)"/><circle r="1.8" fill="currentColor"/></g></svg> Aion Lumen</a>
 <nav aria-label="Hauptnavigation"><a href="#spielfeld">Spielfeld</a>
-<a href="#faelle">Fälle</a><a href="#methode">Methode</a></nav></div></header>
+<a href="#faelle">Fälle</a><a href="#methode">Methode</a></nav><span class="language"><strong aria-current="page">DE</strong> · <a lang="en" hreflang="en" href="en/index.html">English</a></span></div></header>
 <main class="wrap" id="inhalt"><section class="intro"><div><h1>Science <i>Minesweeper</i></h1>
     <p>Kann eine Idee aus einem Fach ein Problem in einem anderen lösen? Wir suchen den kleinsten Versuch, an dem sie scheitern könnte.</p>
     <button class="example start">Am Beispiel mitraten ↓</button></div><svg class="land" viewBox="0 0 470 220" aria-hidden="true"><defs>

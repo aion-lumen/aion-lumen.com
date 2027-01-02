@@ -321,8 +321,18 @@
   },
   {
     "file": "minesweeper/en/3d-ising/index.html",
-    "bytes": 34500,
-    "sha256": "afc92d2cc91ee023be12a8100cf107afb6f359d00b22379a71ec8d770ab73507"
+    "bytes": 34458,
+    "sha256": "1ddf257a48b52379f7682a048810fe60ba40416dc5262e2e7f778b56057c45ed"
+  },
+  {
+    "file": "minesweeper/en/case-03/index.html",
+    "bytes": 48093,
+    "sha256": "118b8bea0d145543e2a05b837b558675ae34bd9285120045e59f7a620ea4d16b"
+  },
+  {
+    "file": "minesweeper/en/index.html",
+    "bytes": 197026,
+    "sha256": "33ef0fdb4e21428b1b230fee58734ebcaab23195d07da0fdbaa65deb5a58ce8e"
   },
   {
     "file": "minesweeper/faelle/2026_12_24_fall5_polaron_openpi/index.html",
@@ -336,8 +346,8 @@
   },
   {
     "file": "minesweeper/faelle/2026_12_26_fall3_openpi_qfi/index.html",
-    "bytes": 54601,
-    "sha256": "17a5dc1124b7d51946d240c830e3d5784aa1057b3500628b0b5210b6acea4797"
+    "bytes": 57362,
+    "sha256": "79f58efe138540ad79d05f30aa2320967c9ac043317d393d381aa6a7d2d21b3b"
   },
   {
     "file": "minesweeper/faelle/2026_12_31_detektor/index.html",
@@ -366,8 +376,8 @@
   },
   {
     "file": "minesweeper/index.html",
-    "bytes": 198878,
-    "sha256": "4127f774f9a4297be60b053b7a1a03b1907d48d9eb48cb5e08a9a810f5121e89"
+    "bytes": 201557,
+    "sha256": "9cd53b2ab33fe7adaa33f9400e6a4b84a4d3123f979bbcb52255ace7431c3166"
   },
   {
     "file": "minesweeper/scripts/2026_12_24_fall5_polaron_openpi/verify_fall5.py",
