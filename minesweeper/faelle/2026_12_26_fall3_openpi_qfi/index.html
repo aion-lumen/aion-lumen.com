@@ -303,6 +303,69 @@ td,th{padding:7px 4px;border-bottom:1px solid var(--line)}
 @media(max-width:820px){.intro p{width:91%}.land{width:36%;right:-4%}}
 @media(max-width:640px){.intro p{width:100%}.intro{padding:18px 1px}.filters .MINE .ico,.filters .FOG .ico{display:block;width:12px}.example{margin-top:8px}}
 @media(max-width:380px){.filters .FOG .ico,.filters .MINE .ico{display:none}}
+
+.feature,.experiment,.summary-box {
+  border:1px solid #36515b;
+  background:radial-gradient(ellipse at 80% 30%,#163341 0,transparent 60%),#0d1c24;
+  border-radius:18px;
+  padding:clamp(20px,3vw,40px);
+}
+.feature,.experiment{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:24px;margin:5px 0 42px}
+.feature h2,.experiment h2{margin:10px 0 12px;text-wrap:balance}
+.feature p,.experiment p{max-width:53ch;margin-bottom:18px}
+.burst{font-size:18px}
+.duo{display:flex;justify-content:space-evenly}
+.duo figure{width:50%;text-align:center}
+.duo svg,#kreis svg{display:block;margin:auto;width:100%;max-width:330px}
+.duo figcaption{font-size:14px;color:var(--text)}
+.summary-link{display:inline-block;font-size:14px;margin:9px 0}
+.feature .summary-link{padding:2px 12px}
+.summary-link:hover,.summary-box a:hover{text-decoration:underline}
+.ising .lead{max-width:75ch}
+.ising .summary-link{margin:16px 0 22px}
+.ratios{display:grid;gap:8px}
+.ratios button{border:1px solid #395361;border-radius:9px;padding:11px 14px;display:flex;flex-wrap:wrap;gap:4px;align-items:center;justify-content:space-between;text-align:left}
+.ratios small{font-family:var(--mono)}
+.ratios button:hover,.ratios button[aria-pressed=true]{border-color:var(--gold)}
+.ratios button[aria-pressed=true]{color:var(--gold);background:#28281f}
+#kreis figcaption{text-align:center;color:var(--text)}
+#kreis strong{color:var(--gold);font:26px var(--serif)}
+.summary-box p{margin:13px 0 0}
+.summary-box h2{color:var(--gold)}
+.findings{margin:22px 0;font-size:16px;table-layout:fixed;font-variant-numeric:tabular-nums}
+.findings th,.findings td{padding:13px 9px;text-align:right}
+.findings th:first-child{text-align:left;width:40%}
+.findings td{color:var(--gold)}
+.findings thead{background:var(--card)}
+.findings tbody th{font-weight:400}
+.detail h1,.card h3,.feature h2,.experiment h2{overflow-wrap:anywhere}
+.wave-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+.wave-cards .sketch{max-height:154px}
+.feature-link{display:inline-block;margin-left:14px}
+@media(max-width:900px){
+ .feature,.experiment{grid-template-columns:1fr;gap:10px}
+ .duo{max-width:490px;width:100%;margin:auto}
+ .feature p,.experiment p{max-width:none}
+ .ratios{grid-template-columns:repeat(3,1fr)}
+ .ratios button{justify-content:center;text-align:center}
+ .wave-cards{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+ .feature,.experiment{padding:18px 15px;margin-bottom:28px}
+ .feature h2,.experiment h2{font-size:30px}
+ .feature p,.experiment p{font-size:15px}
+ .duo figcaption{font-size:12px}
+ .feature .summary-link{padding:0 3px}
+ .ratios{grid-template-columns:1fr}
+ .ratios button{padding:10px;font-size:14px;justify-content:space-between}
+ .ratios small{font-size:12px}
+ .findings{font-size:14px}
+ .findings th,.findings td{padding:10px 4px;hyphens:auto}
+ .findings th:first-child{width:34%}
+ #kreis svg{max-width:255px}
+ .ising .back{margin-bottom:16px}
+}
+@media(max-width:380px){.ratios button{font-size:13px}.duo figcaption{font-size:11px}}
 </style></head><body id="anfang">
 <a class="skip" href="#inhalt">Zum Inhalt</a>
 <header><div class="wrap topline"><a class="logo" href="../../index.html#anfang"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="translate(12 12)" stroke-width="1.2"><ellipse rx="11" ry="4.1" transform="rotate(-35)"/><ellipse rx="11" ry="4.1" transform="rotate(35)"/><ellipse rx="11" ry="4.1" transform="rotate(90)"/><circle r="1.8" fill="currentColor"/></g></svg> Aion Lumen</a>
@@ -350,15 +413,15 @@ td,th{padding:7px 4px;border-bottom:1px solid var(--line)}
     <details><summary>Was die Gegenprüfung korrigiert hat</summary>
     <p>Versuch von Neon (Gemini), Gegenprüfung von Astra (Codex). Beide Rollen wurden mit KI besetzt. Eine unabhängige fachliche Begutachtung steht aus.</p>
     <ul><li><strong>Zielhypothese sauber auf OPEN_EXPERIMENT begrenzt</strong><p>Die Fallkarte verlangte ein gekoppeltes Spin-Boson-Modell; das Skript prüfte Oszillatoren und Spin-Dimer getrennt. Ein Badkorrelator-Fehler setzt keine allgemeine Untergrenze für den Spin-QFI-Fehler.</p></li><li><strong>QFI-Normierungsfaktor 2 und Überschwinger-Beispiel korrigiert</strong><p>In der zweiten Doppelsumme fehlte der Faktor 2 (im Code korrekt). Zudem lag das harmonische P=8-Beispiel (+2,50 % auf 4I_WY) noch unter F_Q; das echte F_Q-Überschreiten liegt bei V2a im anharmonischen Modell bei P=16 (+5,18 %).</p></li><li><strong>Strikter Vergleich bei gleichem P statt gemischter Gitter</strong><p>Kurvenfehler dürfen nur bei identischer Schrittzahl verglichen werden (4,03× bei P=16, 10,25× bei P=32). Aussagen zu halber Schrittzahl, Doppelmulden-Asymptotik und lokaler Skriptlink wurden entfernt.</p></li></ul></details>
-    <details><summary>Technisches Dossier</summary><p class="fine">Überarbeitete Fassung im Markdown-Format. Die interne Versuchsnummer kann von der Fallnummer auf der Seite abweichen.</p><pre># Dossier Final · Tagesfall 3: Quantenphysik
+    <details><summary>Technisches Dossier</summary><p class="fine">Überarbeitete Fassung im Markdown-Format. Die interne Versuchsnummer kann von der Fallnummer auf der Seite abweichen.</p><pre># Dossier Final · Tagesfall 3: `Modellvergleich`
 
-&gt; **3-Satz-Klartext-Zusammenfassung:**  
-&gt; **Frage:** Lässt sich die bead-sparende Frequenz-Optimierung aus offenen Quanten-Pfadintegralen (`arXiv:2612.37703`) auf Pfadintegral-Schätzer für die thermische Quanten-Fisher-Information (QFI) in einem gekoppelten anharmonischen Spin-Boson-Modell (`arXiv:2612.37741`) übertragen?  
-&gt; **Ergebnis:** **Die vereinbarte gekoppelte Zielhypothese bleibt `OPEN_EXPERIMENT`**, weil unser Prüfskript Oszillatoren und ein badfreies Spin-Dimer getrennt untersucht hat. Im getesteten anharmonischen Oszillator zeigt sich jedoch ein scharfer Zielkonflikt (**„Eine Zahl stimmt. Die Kurve täuscht.“**): Bei identischer Schrittzahl $P=16$ sinkt der Fehler der Hilfsgrösse $4I_{\mathrm{WY}}$ von `−4,85 %` auf `−0,29 %`, während der $L_2$-Fehler der Korrelationsfunktion $C(\tau)$ von `4,07 %` auf `16,39 %` steigt (`4,03×` schlechter; bei $P=32$ `10,25×` schlechter).  
-&gt; **Praktische Konsequenz:** Wer nur eine einzelne integrale Schranke prüft, übersieht eine massive Verzerrung der zugrundeliegenden Imaginärzeit-Kurve — und Standard-Closed-Eco (`V2a`) kann $F_Q$ im anharmonischen Oszillator sogar überschreiten (`+5,18 %` bei $P=16$). Vor jeder Aussage zu Spin-QFI-Zeugen oder Rechenvorteilen ist der offene gekoppelte Spin-Boson-Test mit einheitlichem Gitter, mehreren Zufallsstarts und gemessener Laufzeit nötig.
+&gt; **3-Satz-Klartext-Zusammenfassung:**
+&gt; **Frage:** Lässt sich die bead-sparende Frequenz-Optimierung aus offenen Quanten-Pfadintegralen (`arXiv:2612.37703`) auf Pfadintegral-Schätzer für die thermische Quanten-Fisher-Information (QFI) in einem gekoppelten anharmonischen Spin-Boson-Modell (`arXiv:2612.37741`) übertragen?
+&gt; **Ergebnis:** **Die vereinbarte gekoppelte Zielhypothese bleibt `OPEN_EXPERIMENT`**, weil unser Prüfskript Oszillatoren und ein badfreies Spin-Dimer getrennt untersucht hat. Im getesteten anharmonischen Oszillator zeigt sich jedoch ein scharfer Zielkonflikt (**„Eine Zahl stimmt. Die Kurve täuscht.“**): Bei identischer Schrittzahl $P=16$ sinkt der Fehler der Hilfsgrösse $4I_{\mathrm{WY}}$ von `−4,85 %` auf `−0,29 %`, während der $L_2$-Fehler der Korrelationsfunktion $C(\tau)$ von `4,07 %` auf `16,39 %` steigt (`4,03×` schlechter; bei $P=32$ `10,25×` schlechter).
+&gt; **Praktische Konsequenz:** Wer nur eine einzelne integrale Schranke prüft, übersieht eine massive Verzerrung der zugrundeliegenden Imaginärzeit-Kurve, und Standard-Closed-Eco (`V2a`) kann $F_Q$ im anharmonischen Oszillator sogar überschreiten (`+5,18 %` bei $P=16$). Vor jeder Aussage zu Spin-QFI-Zeugen oder Rechenvorteilen ist der offene gekoppelte Spin-Boson-Test mit einheitlichem Gitter, mehreren Zufallsstarts und gemessener Laufzeit nötig.
 
-**Abschlussurteil:** **`OPEN_EXPERIMENT`** *(vereinbarte gekoppelte Spin-Boson-Zielhypothese offen; enger Zielkonflikt im isolierten Oszillator-Teilbefund reproduziert)*  
-**Rolle:** Research Builder · Neon (Gemini) · **Revision:** 1 von 1 nach REFEREE_V1.md (Astra) · **Datum:** 2026-12-27  
+**Abschlussurteil:** **`OPEN_EXPERIMENT`** *(vereinbarte gekoppelte Spin-Boson-Zielhypothese offen; enger Zielkonflikt im isolierten Oszillator-Teilbefund reproduziert)*
+**Rolle:** Research Builder · Neon (Gemini) · **Revision:** 1 von 1 nach REFEREE_V1.md (Astra) · **Datum:** 2026-12-27
 **Prüfskript:** verify_fall3_openpi_qfi.py (isoliert reproduziert über `verify_macos.py`: Exit `0`, `49,63 s`, 5/5 Prüfgruppen bestanden, SHA-256 `bb3a6ea204d425d5905440102c5a179f063fe2c58f8c2275668c7e5076ecd4f0`)
 
 ---
@@ -367,8 +430,8 @@ td,th{padding:7px 4px;border-bottom:1px solid var(--line)}
 
 - **Quelle (`arXiv:2612.37703`):** H. Zheng, D. E. Manolopoulos, M. Ceriotti, *Economised open path integrals for nuclear momentum distributions* ([arxiv.org/abs/2612.37703](https://arxiv.org/abs/2612.37703)). Optimiert Normalmoden-Frequenzen **offener** Pfade (Kosinus-Moden $\sim \pi k/\beta$) für Kernimpulsverteilungen.
 - **Geschlossene Methode (`arXiv:2607.06414`):** Z. Zeng, D. E. Manolopoulos, *Economised path integrals*, *J. Chem. Phys.* **165**, 134104 (2026) ([arxiv.org/abs/2607.06414](https://arxiv.org/abs/2607.06414)). Optimiert die internen Frequenzen $\Omega_k$ **geschlossener** Ringpolymere gezielt auf den harmonischen Gyrationsradius $R_g^2(\omega)$.
-- **Zielarbeit (`arXiv:2612.37741`):** F. Yan, A. Weichselbaum, L. Kish, I. Zaliznyak, R. Konik, *Symmetry-Enhanced Detection of Entanglement in Quantum Spin Systems* ([arxiv.org/abs/2612.37741](https://arxiv.org/abs/2612.37741)). Untersucht symmetriegestützte Schranken für Verschränkungstiefe in Quantenspinsystemen (u. a. $\text{YbAlO}_3$) — **keinen** Pfadintegral-Algorithmusvergleich.
-- **Exakte QFI- und Schranken-Theorie:** P. Hauke et al., *Nature Physics* **12**, 778–782 (2016) ([arxiv.org/abs/1509.01739](https://arxiv.org/abs/1509.01739)); I. Frérot &amp; T. Roscilde, *Phys. Rev. B* **94**, 075121 (2016) ([arxiv.org/abs/1509.06741](https://arxiv.org/abs/1509.06741)); S. Luo, *Proc. Amer. Math. Soc.* **132**, 885–890 (2004) ([doi.org/10.1090/S0002-9939-03-07175-2](https://doi.org/10.1090/S0002-9939-03-07175-2)). Diese Arbeiten betreffen exakte Quantengrössen; die hier getestete Paritäts-Split-Variante `V2b_JointEco` wird nüchtern als *hier getestete Variante* ohne Neuheitsbehauptung geführt.
+- **Zielarbeit (`arXiv:2612.37741`):** F. Yan, A. Weichselbaum, L. Kish, I. Zaliznyak, R. Konik, *Symmetry-Enhanced Detection of Entanglement in Quantum Spin Systems* ([arxiv.org/abs/2612.37741](https://arxiv.org/abs/2612.37741)). Untersucht symmetriegestützte Schranken für Verschränkungstiefe in Quantenspinsystemen (u. a. $\text{YbAlO}_3$) **keinen** Pfadintegral-Algorithmusvergleich.
+- **Exakte QFI- und Schranken-Theorie:** P. Hauke et al., *Nature Physics* **12**, 778 bis 782 (2016) ([arxiv.org/abs/1509.01739](https://arxiv.org/abs/1509.01739)); I. Frérot &amp; T. Roscilde, *Phys. Rev. B* **94**, 075121 (2016) ([arxiv.org/abs/1509.06741](https://arxiv.org/abs/1509.06741)); S. Luo, *Proc. Amer. Math. Soc.* **132**, 885 bis 890 (2004) ([doi.org/10.1090/S0002-9939-03-07175-2](https://doi.org/10.1090/S0002-9939-03-07175-2)). Diese Arbeiten betreffen exakte Quantengrössen; die hier getestete Paritäts-Split-Variante `V2b_JointEco` wird nüchtern als *hier getestete Variante* ohne Neuheitsbehauptung geführt.
 
 ---
 
@@ -384,7 +447,7 @@ $$4\operatorname{Var}_Q(\hat{q}) = 4 R_g^2 \;\le\; 4 I_{\mathrm{WY}}(\hat{q}) = 
 1. **Kein direktes lineares $C(\tau)$-Funktional für exaktes $F_Q$:** Jedes lineare Funktional $L[C] = \int_0^\beta w(\tau)C(\tau)\,d\tau$ hat einen Spektralkern, für den $f_L(x)\cosh x$ ganz in $\mathbb{C}$ ist; für $F_Q$ besitzt $\sinh^2 x / \cosh x$ hingegen Pole bei $x = i\pi(n+\tfrac{1}{2})$.
 2. **Negative Kontrolle (`V1_OpenEco`):** Das direkte Einsetzen des getesteten offenen Frequenzsatzes in einen geschlossenen Ring verändert die offene Transformation aus `2612.37703` und verfehlt die geschlossenen Matsubara-Moden ($2\pi k/\beta$ statt $\pi k/\beta$). Es dient hier als klare Negativkontrolle.
 3. **Nicht-lokale Federmatrix bei ungleichmässiger Frequenz-Umverteilung (`V2a`, `V2b`):** Eine gleichmässige Skalierung aller Trotter-Frequenzen skaliert lediglich die lokale Federmatrix. Die *ungleichmässige* Optimierung individueller Normalmoden in `V2a` (`2607.06414`) und in der hier getesteten Variante `V2b` erzeugt dagegen eine dichte nicht-lokale Realraum-Federmatrix ($\max_{d\ge 2}|K_{0,d}|/|K_{0,1}| = 0,853$ für `V2a` bzw. $0,648$ für `V2b` bei $P=16$, gegenüber $1,7\times 10^{-15}$ bei Trotter). Dadurch verliert der Ring die lokale Propagator-Struktur und verzerrt $C(\tau)$.
-4. **Abgrenzung zum gekoppelten Spin-Boson-Modell (Referee-Befund 1):** Ein Fehler im Badkorrelator $C(\tau)$ setzt **keine** quantitative Untergrenze für den Fehler einer Spin-QFI — dieser hängt unter anderem von der Kopplungsstärke ab und verschwindet im Grenzfall verschwindender Kopplung. Da das Prüfskript Oszillatoren und ein badfreies 2-Spin-$\frac{1}{2}$-Dimer getrennt untersucht, bleibt die vereinbarte Spin-Boson-Zielhypothese ausdrücklich **`OPEN_EXPERIMENT`**.
+4. **Abgrenzung zum gekoppelten Spin-Boson-Modell (Referee-Befund 1):** Ein Fehler im Badkorrelator $C(\tau)$ setzt **keine** quantitative Untergrenze für den Fehler einer Spin-QFI. Dieser hängt unter anderem von der Kopplungsstärke ab und verschwindet im Grenzfall verschwindender Kopplung. Da das Prüfskript Oszillatoren und ein badfreies 2-Spin-$\frac{1}{2}$-Dimer getrennt untersucht, bleibt die vereinbarte Spin-Boson-Zielhypothese ausdrücklich **`OPEN_EXPERIMENT`**.
 
 ---
 
@@ -393,7 +456,7 @@ $$4\operatorname{Var}_Q(\hat{q}) = 4 R_g^2 \;\le\; 4 I_{\mathrm{WY}}(\hat{q}) = 
 Alle Werte stammen unverändert aus dem isolierten Prüflauf von `verify_fall3_openpi_qfi.py` (Exit `0`, `49,63 s`, 5/5 Prüfgruppen bestanden).
 
 ### Kernbefund · Anharmonischer Oszillator ($V = \tfrac{1}{2}q^2 + \tfrac{1}{2}q^4$, $\beta = 8{,}0$, 16’000 IS-Samples, 1 Seed)
-*Exakte ED-Referenz:* $F_Q = 1{,}223248$, $4I_{\mathrm{WY}} = 1{,}219634$ (`−0,30 %` vs. $F_Q$), $4\operatorname{Var}_Q = 1{,}035655$ (`−15,34 %` vs. $F_Q$).  
+*Exakte ED-Referenz:* $F_Q = 1{,}223248$, $4I_{\mathrm{WY}} = 1{,}219634$ (`−0,30 %` vs. $F_Q$), $4\operatorname{Var}_Q = 1{,}035655$ (`−15,34 %` vs. $F_Q$).
 *Vergleich strikt bei identischer Schrittzahl $P$ (relative Fehler in %, $\pm$ ein Stichproben-Standardfehler):*
 
 | $P$ | Verfahren | Fehler $4I_{\mathrm{WY}}$ vs. $4I_{\mathrm{WY}}$ | Näherung $4I_{\mathrm{WY}}$ vs. $F_Q$ | $L_2$-Fehler von $C(\tau)$ | Kurven-Quotient vs. Trotter |
@@ -423,7 +486,7 @@ Die vereinbarte Zielhypothese der Fallkarte wird als **`OPEN_EXPERIMENT`** abges
 3. Abbruchregel vorab festlegen: Scheitert `V2a`/`V2b` an Spin-QFI-Fehlern $&gt; 2\,\%$, an Überschwingern über exaktes $F_Q(\hat{\sigma}_z)$ oder an fehlendem Laufzeitgewinn gegenüber Standard-Trotter, ist der Transfer auch im gekoppelten Modell verworfen.</pre></details>
     <details><summary>KI-Gutachten zum ersten Entwurf</summary><p class="fine">Das Gutachten bezieht sich auf den früheren Stand vor den Korrekturen. Interne Dateiverweise sind gekürzt.</p><pre># Tagesfall 3 · Open PI und Quanten-Fisher-Information
 
-**Referee-Urteil · `ONE_REVISION_NEEDED`**  
+**Referee-Urteil · `ONE_REVISION_NEEDED`**
 Astra · 27.12.2026 · Fallkarte · Entwurf · isoliertes Prüfprotokoll
 
 Die Schutzprobe und alle fünf Prüfgruppen bestanden. Dasselbe Skript mit identischen Zufallsstarts reproduziert die tabellierten Werte in 49,63 s, Exit 0, SHA-256 `bb3a6ea204d425d5905440102c5a179f063fe2c58f8c2275668c7e5076ecd4f0`. Das bestätigt die Rechnung innerhalb dieser Implementierung. Für die einmalige Revision sind drei Punkte entscheidend.
@@ -460,8 +523,8 @@ Die Fehlerquotienten der Kurven sind **4,03 bei P = 16** und **10,25 bei P = 32*
 3. Eine Formel und die Deutung einer Prozentzahl brauchen Korrektur.
 4. Der entscheidende gekoppelte Versuch bleibt offen.
 5. Eine Überarbeitung genügt, wenn sie den Befund klar eingrenzt.</pre></details>
-    </section><a class="back" href="../../index.html#faelle">← Alle drei Fälle</a></article></main>
-<footer class="wrap"><span>Science Minesweeper · Aion Lumen</span><span>Datenstand 28.12.2026</span>
+    </section><a class="back" href="../../index.html#faelle">← Alle Fälle</a></article></main>
+<footer class="wrap"><span>Science Minesweeper · Aion Lumen</span><span>Datenstand 02.01.2027</span>
 <a href="#anfang">Nach oben ↑</a></footer><script>(() => {
   'use strict';
   const all = (selector, parent = document) => [...parent.querySelectorAll(selector)];
@@ -570,6 +633,17 @@ Die Fehlerquotienten der Kurven sind **4,03 bei P = 16** und **10,25 bei P = 32*
     window.addEventListener('resize', shift);
     control.addEventListener('input', shift);
     shift();
+  }
+})();
+
+(() => {
+  const choices = [...document.querySelectorAll('[data-ratio]')];
+  const plots = document.querySelectorAll('[data-plot]');
+  for (const choice of choices) {
+    choice.addEventListener('click', () => {
+      for (const other of choices) other.setAttribute('aria-pressed', String(other === choice));
+      for (const fig of plots) fig.hidden = fig.dataset.plot !== choice.dataset.ratio;
+    });
   }
 })();
 </script></body></html>

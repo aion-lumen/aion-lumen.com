@@ -303,6 +303,69 @@ td,th{padding:7px 4px;border-bottom:1px solid var(--line)}
 @media(max-width:820px){.intro p{width:91%}.land{width:36%;right:-4%}}
 @media(max-width:640px){.intro p{width:100%}.intro{padding:18px 1px}.filters .MINE .ico,.filters .FOG .ico{display:block;width:12px}.example{margin-top:8px}}
 @media(max-width:380px){.filters .FOG .ico,.filters .MINE .ico{display:none}}
+
+.feature,.experiment,.summary-box {
+  border:1px solid #36515b;
+  background:radial-gradient(ellipse at 80% 30%,#163341 0,transparent 60%),#0d1c24;
+  border-radius:18px;
+  padding:clamp(20px,3vw,40px);
+}
+.feature,.experiment{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:24px;margin:5px 0 42px}
+.feature h2,.experiment h2{margin:10px 0 12px;text-wrap:balance}
+.feature p,.experiment p{max-width:53ch;margin-bottom:18px}
+.burst{font-size:18px}
+.duo{display:flex;justify-content:space-evenly}
+.duo figure{width:50%;text-align:center}
+.duo svg,#kreis svg{display:block;margin:auto;width:100%;max-width:330px}
+.duo figcaption{font-size:14px;color:var(--text)}
+.summary-link{display:inline-block;font-size:14px;margin:9px 0}
+.feature .summary-link{padding:2px 12px}
+.summary-link:hover,.summary-box a:hover{text-decoration:underline}
+.ising .lead{max-width:75ch}
+.ising .summary-link{margin:16px 0 22px}
+.ratios{display:grid;gap:8px}
+.ratios button{border:1px solid #395361;border-radius:9px;padding:11px 14px;display:flex;flex-wrap:wrap;gap:4px;align-items:center;justify-content:space-between;text-align:left}
+.ratios small{font-family:var(--mono)}
+.ratios button:hover,.ratios button[aria-pressed=true]{border-color:var(--gold)}
+.ratios button[aria-pressed=true]{color:var(--gold);background:#28281f}
+#kreis figcaption{text-align:center;color:var(--text)}
+#kreis strong{color:var(--gold);font:26px var(--serif)}
+.summary-box p{margin:13px 0 0}
+.summary-box h2{color:var(--gold)}
+.findings{margin:22px 0;font-size:16px;table-layout:fixed;font-variant-numeric:tabular-nums}
+.findings th,.findings td{padding:13px 9px;text-align:right}
+.findings th:first-child{text-align:left;width:40%}
+.findings td{color:var(--gold)}
+.findings thead{background:var(--card)}
+.findings tbody th{font-weight:400}
+.detail h1,.card h3,.feature h2,.experiment h2{overflow-wrap:anywhere}
+.wave-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+.wave-cards .sketch{max-height:154px}
+.feature-link{display:inline-block;margin-left:14px}
+@media(max-width:900px){
+ .feature,.experiment{grid-template-columns:1fr;gap:10px}
+ .duo{max-width:490px;width:100%;margin:auto}
+ .feature p,.experiment p{max-width:none}
+ .ratios{grid-template-columns:repeat(3,1fr)}
+ .ratios button{justify-content:center;text-align:center}
+ .wave-cards{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+ .feature,.experiment{padding:18px 15px;margin-bottom:28px}
+ .feature h2,.experiment h2{font-size:30px}
+ .feature p,.experiment p{font-size:15px}
+ .duo figcaption{font-size:12px}
+ .feature .summary-link{padding:0 3px}
+ .ratios{grid-template-columns:1fr}
+ .ratios button{padding:10px;font-size:14px;justify-content:space-between}
+ .ratios small{font-size:12px}
+ .findings{font-size:14px}
+ .findings th,.findings td{padding:10px 4px;hyphens:auto}
+ .findings th:first-child{width:34%}
+ #kreis svg{max-width:255px}
+ .ising .back{margin-bottom:16px}
+}
+@media(max-width:380px){.ratios button{font-size:13px}.duo figcaption{font-size:11px}}
 </style></head><body id="anfang">
 <a class="skip" href="#inhalt">Zum Inhalt</a>
 <header><div class="wrap topline"><a class="logo" href="../../index.html#anfang"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="translate(12 12)" stroke-width="1.2"><ellipse rx="11" ry="4.1" transform="rotate(-35)"/><ellipse rx="11" ry="4.1" transform="rotate(35)"/><ellipse rx="11" ry="4.1" transform="rotate(90)"/><circle r="1.8" fill="currentColor"/></g></svg> Aion Lumen</a>
@@ -332,10 +395,10 @@ td,th{padding:7px 4px;border-bottom:1px solid var(--line)}
     <details><summary>Was die Gegenprüfung korrigiert hat</summary>
     <p>Versuch von Neon (Gemini), Gegenprüfung von Astra (Codex). Beide Rollen wurden mit KI besetzt. Eine unabhängige fachliche Begutachtung steht aus.</p>
     <ul><li><strong>Zwei Messgrössen waren bei endlichem P nicht identisch</strong><p>Der Builder prüfte im Unit-Test die offene End-to-End-Krümmung (0,767), während die Tabellen den geschlossenen Virialschätzer (0,741) ausgaben. Erst die unabhängige Transfermatrix trennte beide exakt.</p></li><li><strong>Die erste Fehlerschätzung war zu klein</strong><p>Zwölf unabhängige Zufalls-Seeds zeigten, dass der umgewichtete Schätzer wild zwischen 0,11 und 1,16 schwankt. Die normale Block-Fehlerrechnung unterschätzte die Unsicherheit um mehr als das Vierfache.</p></li><li><strong>Die Grenze gilt für die globale Umgewichtung</strong><p>Bei unabhängigen Schwingungen sinkt der effektive Stichprobenanteil im Grenzfall pro zusätzlicher Schwingung um den Faktor 0,9735. Lokale Verfahren bleiben offen.</p></li></ul></details>
-    <details><summary>Technisches Dossier</summary><p class="fine">Überarbeitete Fassung im Markdown-Format. Die interne Versuchsnummer kann von der Fallnummer auf der Seite abweichen.</p><pre># DOSSIER FINAL — Stufe 2 · Fall 5: Displaced Phonon Vacuum (D2-DMC) $\to$ Economised Open Path Integrals
+    <details><summary>Technisches Dossier</summary><p class="fine">Überarbeitete Fassung im Markdown-Format. Die interne Versuchsnummer kann von der Fallnummer auf der Seite abweichen.</p><pre># DOSSIER FINAL. Stufe 2 · Fall 5: Displaced Phonon Vacuum (D2-DMC) $\to$ Economised Open Path Integrals
 
 **Datum:** 25. Dezember 2026
-**Rolle:** Research Builder (Neon) nach Adversarial-Referee-Review (Astra, `REFEREE_V1.md`)  
+**Rolle:** Research Builder (Neon) nach Adversarial-Referee-Review (Astra, `REFEREE_V1.md`)
 **Skript:** `verify_fall5.py` (Python 3 Stdlib, deterministisch, Laufzeit 49.7 s, Exit 0, alle Unit-Tests grün)
 
 &gt; **Abschlussurteil:**
@@ -366,7 +429,7 @@ $$-g_P&#x27;&#x27;(0) = \sigma_{p,P}^2 = c_0 - \mathbf{b}^T\mathbf{M}^{-1}\mathb
 Beide Größen konvergieren wie $O(P^{-2})$ gegen $\frac{\omega}{2}\coth(\beta\omega/2)$, jedoch von **entgegengesetzten Seiten** (bei $\beta=4, \omega=1.5, P=16$: $p^2_{CV,16} = 0.740947$ vs. $-g_{16}&#x27;&#x27;(0) = 0.766996$ bei exakt $0.753727$).
 
 ### 2.2 Drei sauber getrennte Mechanismen
-- **(B) Statischer Shift ($q_j = q&#x27;_j + c$, $Q_{\alpha,j} = Q&#x27;_{\alpha,j} + \bar{Q}_\alpha^{\text{cl}}$ — wörtliches Realraum-Analogon zu D2-DMC $\hat{D}(\alpha)$):** Einheits-Jacobi-Determinante ($\det J = 1$); lässt $q_{j+1}-q_j$, $r = q_P - q_0$ und die gesamte Wirkung strikt invariant. Bei identischem Seed stimmen (A) und (B) numerisch auf Maschinengenauigkeit ($\sim 10^{-15}$) überein; bei unabhängigen Seeds sind sie im Erwartungswert identisch.
+- **(B) Statischer Shift ($q_j = q&#x27;_j + c$, $Q_{\alpha,j} = Q&#x27;_{\alpha,j} + \bar{Q}_\alpha^{\text{cl}}$. Wörtliches Realraum-Analogon zu D2-DMC $\hat{D}(\alpha)$):** Einheits-Jacobi-Determinante ($\det J = 1$); lässt $q_{j+1}-q_j$, $r = q_P - q_0$ und die gesamte Wirkung strikt invariant. Bei identischem Seed stimmen (A) und (B) numerisch auf Maschinengenauigkeit ($\sim 10^{-15}$) überein; bei unabhängigen Seeds sind sie im Erwartungswert identisch.
 - **(C1) Verschobene harmonische Referenz mit Reweighting:** Exakte i.i.d.-Ziehung aus $H_{\text{ref}} = \frac{p^2}{2} + \frac{1}{2}\omega_{\text{ref}}^2(q-q_{\text{ref}})^2$ ergibt mit $\mathbf{z}=(x,y_1,\dots,y_{P-1})$, $q_0 = q_{\text{ref}}+x-r/2$, $q_P = q_{\text{ref}}+x+r/2$, $b_1=-b_{P-1}=(2\tau)^{-1}$, $c_0=(2\tau)^{-1}+\frac{1}{4}\tau\omega_{\text{ref}}^2$:
   $$g_P(r) = e^{-\frac{1}{2}\sigma_{p,P}^2 r^2}\,\frac{\langle e^{-\tau\sum_{j=0}^P w_j\Delta V(q_j)}\rangle_{\text{ref},r}}{\langle e^{-\tau\sum_{j=0}^P w_j\Delta V(q_j)}\rangle_{\text{ref},0}}, \qquad \Delta V = V - U.$$
   Für ein **globales Produkt-Reweighting** von $N_b$ unabhängigen, ungekoppelten Moden gilt im großen Stichprobenlimit exakt (ohne Lognormal-Näherung):
@@ -379,28 +442,28 @@ Beide Größen konvergieren wie $O(P^{-2})$ gegen $\frac{\omega}{2}\coth(\beta\o
 
 **Unit-Tests (alle grün):**
 - `[Test 1]` 1D-HO-Diagonalisierung: $|\Delta\langle p^2\rangle| = 1.62\times 10^{-13}$, $|\Delta g(r)| = 1.15\times 10^{-13}$.
-- `[Test 2]` Exakte Trennung beider endlicher-$P$-Schätzer ($\beta=4, \omega=1.5$, exakt $0.753727$):  
+- `[Test 2]` Exakte Trennung beider endlicher-$P$-Schätzer ($\beta=4, \omega=1.5$, exakt $0.753727$):
   $P=16$: $p^2_{CV} = \mathbf{0.740947}$ ($-0.012780$) vs. $-g_{16}&#x27;&#x27;(0) = \mathbf{0.766996}$ ($+0.013269$, Verhältnis $1+a^2 = 1.035156$); exakte $O(P^{-2})$-Viertelung bei $P=32 \to 64$ für beide Schätzer.
 - `[Test 3]` 2D gekoppelter HO: $|\Delta\langle p^2\rangle| = 5.24\times 10^{-9}$, $|\Delta g(r)| = 6.64\times 10^{-9}$.
 
 *Methodik der Effizienzmessung:* Effizienzvergleiche erfolgen über **$\text{Kosten} = T \times \mathrm{SE}^2$** (Laufzeit $\times$ quadrierter Block-Standardfehler, kleiner ist besser; für C1-$p^2_{CV}$ mit der reinen Closed-Path-Zeit $T_{p^2}$, für $g(r)$ mit $T_{\text{tot}}$). **MCMC-ESS** ($N/\tau_{\text{int}}$) und **Kish-ESS** ($(\sum w)^2/\sum w^2$, bei $g(r)$ nur Zähler) werden strikt als getrennte deskriptive Kennzahlen ausgewiesen.
 
 ### Tabelle 1 · Exp 1A: 1D Verschobener asymmetrisch-anharmonischer Oszillator (Regime I)
-$V(q)=\frac{1}{2}(1.5)^2(q-2)^2 + 0.25(q-2)^3 + 0.20(q-2)^4$, $\beta=4.0$, $P=16$, $N=20\,000$.  
-**Exakte Diagonalisierung:** $\langle q\rangle = 1.92581$, $\langle p^2\rangle = 0.84452$, $g(1.00)=0.65395$.  
-**Exakte Trotter-Transfermatrix für $p^2_{CV}$:** $P=16$: **$0.823791$** ($-0.020727$), $P=32$: **$0.839145$** ($-0.005372$, Faktor $3.86$), $P=64$: **$0.843162$** ($-0.001356$, Faktor $3.96$ — saubere asymptotische $O(P^{-2})$-Viertelung).
+$V(q)=\frac{1}{2}(1.5)^2(q-2)^2 + 0.25(q-2)^3 + 0.20(q-2)^4$, $\beta=4.0$, $P=16$, $N=20\,000$.
+**Exakte Diagonalisierung:** $\langle q\rangle = 1.92581$, $\langle p^2\rangle = 0.84452$, $g(1.00)=0.65395$.
+**Exakte Trotter-Transfermatrix für $p^2_{CV}$:** $P=16$: **$0.823791$** ($-0.020727$), $P=32$: **$0.839145$** ($-0.005372$, Faktor $3.86$), $P=64$: **$0.843162$** ($-0.001356$, Faktor $3.96$. Saubere asymptotische $O(P^{-2})$-Viertelung).
 
 | Verfahren | $p^2_{CV} \pm \text{SE}$ | vs. Exakt | ESS-Typ / Wert | $T_{\text{tot}}$ (s) | $T\cdot\text{SE}^2(p^2_{CV})$ | $g(1.00) \pm \text{SE}$ | $T\cdot\text{SE}^2(g_1)$ |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | (A) Baseline Open-PIMC | $0.82332 \pm 0.00612$ | $-0.02119$ | MCMC: $3400$ | $0.88$ | $3.31\times 10^{-5}$ | $0.63612 \pm 0.00596$ | $3.1\times 10^{-5}$ |
 | (B) Statischer Shift ($q_*=2$) | $0.82792 \pm 0.00654$ | $-0.01660$ | MCMC: $3706$ | $0.88$ | $3.78\times 10^{-5}$ | $0.65674 \pm 0.00761$ | $5.1\times 10^{-5}$ |
-| (C1-bare) Unverschoben ($q_{\text{ref}}=0$) | $0.48798 \pm 0.06312$ | $-0.35653$ | Kish: **$2.2$** | $1.61$ | $1.24\times 10^{-3}$ | Kollaps (Kish $=1.3$) | — |
+| (C1-bare) Unverschoben ($q_{\text{ref}}=0$) | $0.48798 \pm 0.06312$ | $-0.35653$ | Kish: **$2.2$** | $1.61$ | $1.24\times 10^{-3}$ | Kollaps (Kish $=1.3$) | k. A. |
 | (C1-disp) Verschobene FK-Ref. | $0.82589 \pm 0.00224$ | $-0.01863$ | Kish: $19727$ | $1.62$ | $1.58\times 10^{-6}$ | $0.64719 \pm 0.00089$ | $1.3\times 10^{-6}$ |
-| *(Check: C1-disp, $P=32$, $N=20\text{k}$)* | $0.83631 \pm 0.00198$ | $-0.00821$ | Kish: $19753$ | $0.77$ | $3.01\times 10^{-6}$ | *(Transfermatrix: $0.83915$)* | — |
-| *(Check: C1-disp, $P=64$, $N=10\text{k}$)* | $0.85023 \pm 0.00347$ | $+0.00571$ | Kish: $9877$ | $1.08$ | $1.31\times 10^{-5}$ | *(Transfermatrix: $0.84316$)* | — |
+| *(Check: C1-disp, $P=32$, $N=20\text{k}$)* | $0.83631 \pm 0.00198$ | $-0.00821$ | Kish: $19753$ | $0.77$ | $3.01\times 10^{-6}$ | *(Transfermatrix: $0.83915$)* | k. A. |
+| *(Check: C1-disp, $P=64$, $N=10\text{k}$)* | $0.85023 \pm 0.00347$ | $+0.00571$ | Kish: $9877$ | $1.08$ | $1.31\times 10^{-5}$ | *(Transfermatrix: $0.84316$)* | k. A. |
 
-### Tabelle 2 · Exp 1B &amp; 1C: Bruchregime von (C1) — Schwerendiger Gewichtskollaps &amp; Shift-Empfindlichkeit
-**Exp 1B (Asymmetrische Doppelmulde):** $V_{\text{DW}}(q)=0.4(q-2)^4-1.6(q-2)^2+0.25(q-2)$, $\beta=4.0$, $P=16$, $N=20\,000$.  
+### Tabelle 2 · Exp 1B &amp; 1C: Bruchregime von (C1). Schwerendiger Gewichtskollaps &amp; Shift-Empfindlichkeit
+**Exp 1B (Asymmetrische Doppelmulde):** $V_{\text{DW}}(q)=0.4(q-2)^4-1.6(q-2)^2+0.25(q-2)$, $\beta=4.0$, $P=16$, $N=20\,000$.
 **Exakte Diagonalisierung:** $\langle q\rangle=1.08113$, $\langle p^2\rangle=0.91399$, $g(1.50)=0.42309$, $g(2.00)=0.26271$. *(Transfermatrix bei $P=16$: $g_{16}(1.50)=0.40775$, $g_{16}(2.00)=0.25250$.)*
 
 | Verfahren (Exp 1B) | $p^2_{CV} \pm \text{SE}$ | ESS-Typ / Wert (%) | $T\cdot\text{SE}^2(p^2_{CV})$ | $g(1.50) \pm \text{SE}$ | $g(2.00) \pm \text{SE}$ |
@@ -415,7 +478,7 @@ $^\dagger$ **Schwerendige Gewichtskollaps-Instabilität statt Gauß-Signifikanz:
 - **Exp 1C (Shift-Fehler &amp; großes $r$, $N=10\,000$):** In Regime I fällt die Kish-ESS schon bei $\delta q_{\text{ref}}=0.5$ von $98.7\%$ auf $5.1\%$ ($\text{Kish}_0=508$), bei $\delta q_{\text{ref}}=1.0$ auf $0.28\%$ ($28.3$) und bei $\delta q_{\text{ref}}=2.0$ auf $0.03\%$ ($3.0$). Bei starker quartischer Anharmonizität ($\lambda=1.0, \gamma=0.4$, exakter Shift) fällt die Zähler-Kish-ESS insgesamt von $94.0\%$ ($r=0$, nach leichtem statistischem Rauschen $94.1\%$ bei $r=0.5$) auf $76.2\%$ ($r=2.5$).
 
 ### Tabelle 3 · Exp 2A &amp; 2B: 2D Polaron-Modell &amp; Globales Produkt-Reweighting ($N_b$)
-**Exp 2A (2D Polaron):** $V(q,Q)=V_{\text{RegI}}(q)+\frac{1}{2}\omega_b^2(Q-\frac{c}{\omega_b^2}q)^2$ ($\omega_b=1.2, c=3.0$), $\beta=4.0$, $P=16$, $N=20\,000$.  
+**Exp 2A (2D Polaron):** $V(q,Q)=V_{\text{RegI}}(q)+\frac{1}{2}\omega_b^2(Q-\frac{c}{\omega_b^2}q)^2$ ($\omega_b=1.2, c=3.0$), $\beta=4.0$, $P=16$, $N=20\,000$.
 **Exakte 2D-Diagonalisierung ($14\times 14$):** $\langle q\rangle=1.93619$, $\langle p^2\rangle=1.45180$, $g(1.00)=0.48306$.
 
 | Verfahren (2D Polaron, Schrittweite `step_q`) | $p^2_{CV} \pm \text{SE}$ | $\tau_{\text{int}}(q)$ | ESS$(q)$ | ESS$(p^2)$ | $T_{\text{tot}}$ (s) | $T\cdot\text{SE}^2(p^2_{CV})$ | $T\cdot\text{SE}^2(g_1)$ |
@@ -428,12 +491,12 @@ $^\dagger$ **Schwerendige Gewichtskollaps-Instabilität statt Gauß-Signifikanz:
 
 *Transparenz zu C2:* C2 nutzt dank entkoppelter Bad-Nullmode eine größere System-Schrittweite (`step_q=0.70` vs. `0.45` in A/B). Der Faktor $5.7\times$ in $\tau_{\text{int}}$ betrifft die Positionskoordinate $\langle q\rangle$; für $p^2_{CV}$ sinkt $T\cdot\text{SE}^2$ gegenüber (B) um Faktor $1.7\times$ (gegenüber A um $4.8\times$), während $T\cdot\text{SE}^2(g_1)$ praktisch unverändert bleibt ($4.89\times 10^{-4}$ vs. $5.03\times 10^{-4}$ bei B).
 
-**Exp 2B (Aussage streng begrenzt auf globales Produkt-Reweighting ungekoppelter Moden):**  
+**Exp 2B (Aussage streng begrenzt auf globales Produkt-Reweighting ungekoppelter Moden):**
 $N_b$ unabhängige, ungekoppelte Moden mit $V_b = \frac{1}{2}1.5^2 Q^2 + 0.35 Q^3 + 0.50 Q^4$ ($\beta=4, P=16$, FK-Referenz $q_{\text{ref}}=-0.0705, \omega_{\text{ref}}=1.9220$, $N=4\,000$). Da sich ungekoppelte Badfaktoren aus normierten Systemmitteln analytisch kürzen, erzeugt globales Mitgewichten vermeidbaren Produkt-Kollaps mit exaktem Transfermatrix-Faktor **$\rho = Z_P(V)^2/(Z_P(U)Z_P(2V-U)) = 0.973533$** ($0.973534$ bei feinerem Gitter $\Delta q=1/16$):
 
 | $N_{\text{bath}}$ | $1$ | $4$ | $8$ | $16$ | $32$ | $64$ | $128$ | $300$ *(exakt)* |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Empirische Kish-ESS / $N$ | $97.45\%$ | $89.69\%$ | $80.70\%$ | $65.28\%$ | $43.14\%$ | $21.77\%$ | $3.79\%$ | — |
+| Empirische Kish-ESS / $N$ | $97.45\%$ | $89.69\%$ | $80.70\%$ | $65.28\%$ | $43.14\%$ | $21.77\%$ | $3.79\%$ | k. A. |
 | **Exaktes Limit $\rho^{N_b}$** | $97.35\%$ | $89.83\%$ | $80.69\%$ | $65.10\%$ | $42.39\%$ | $17.97\%$ | $3.23\%$ | **$3.20\times 10^{-4}$** |
 
 ---
@@ -443,7 +506,7 @@ $N_b$ unabhängige, ungekoppelte Moden mit $V_b = \frac{1}{2}1.5^2 Q^2 + 0.35 Q^
 1. **Abschlussurteil Fall 5:** Der statische D2-DMC-Shift ($\hat{D}(\alpha)$) als eigenständiger Open-PI-Effizienzmechanismus ist **`FALSIFIED`** (kein Sign-Problem in Open-PI, strikte Realraum-Translationsinvarianz, kein Trotter-Gewinn).
 2. **Numerische Evidenz (reproduziert &amp; referee-geprüft):** `verify_fall5.py` trennt $p^2_{CV}$ und $-g_P&#x27;&#x27;(0)$ exakt (Unit-Tests grün), verifiziert $O(P^{-2})$-Viertelung via Transfermatrix und belegt in 1D/2D die Nullwirkung des statischen Shifts (B $\equiv$ A).
 3. **Grenzen von Reweighting (C1) &amp; Entkopplung (C2):** C1 gewinnt in unimodalem 1D, kollabiert aber schwerendig in Doppelmulden (12-Seed-SD $4.0\times$ größer als Block-SE) sowie exponentiell bei globalem Produkt-Reweighting ($0.973534^{N_b} = 3.20\times 10^{-4}$ bei $N_b=300$); C2 entkoppelt nur lineare harmonische Bäder (verbessert vor allem $\tau_{\text{int}}(q)$, kaum $g(r)$).
-4. **Prior-Art-Einordnung:** Die Grundbausteine von C1 und C2 sind etablierte **`PRIOR_ART`** (Feynman 1955, Lang–Firsov 1962, Feynman–Kleinert 1986, Lin et al. 2010, Ceriotti et al. 2012, Mielke–Truhlar 2016), ohne Identitätsbehauptung für genau diesen offenen Quotienten.
+4. **Prior-Art-Einordnung:** Die Grundbausteine von C1 und C2 sind etablierte **`PRIOR_ART`** (Feynman 1955, Lang-Firsov 1962, Feynman-Kleinert 1986, Lin et al. 2010, Ceriotti et al. 2012, Mielke-Truhlar 2016), ohne Identitätsbehauptung für genau diesen offenen Quotienten.
 5. **Abgegrenzte Restfrage (nicht getestet):** Lokale additive Control Variates (nur auf dem offenen Kern), gekoppelte anharmonische Bäder und Kombinationen mit Eco-Open-PI-Frequenzen bleiben ungeprüft; Tagesfall #1 ist damit sauber abgeschlossen.</pre></details>
     <details><summary>KI-Gutachten zum ersten Entwurf</summary><p class="fine">Das Gutachten bezieht sich auf den früheren Stand vor den Korrekturen. Interne Dateiverweise sind gekürzt.</p><pre># Science Minesweeper · Stufe 2 · Fall 5 · 25.12.2026
 
@@ -473,8 +536,8 @@ Direktes Quadrieren des symmetrischen Trotter-Kerns bis P = 16 auf [−5,5] mit 
 3. Der statische Shift bringt keinen Gewinn.
 4. C1 zeigt Ausfälle, die Generalisierung auf reale Bäder bleibt offen.
 5. Schätzer trennen, Überaussagen streichen, danach den Fall abschließen.</pre></details>
-    </section><a class="back" href="../../index.html#faelle">← Alle drei Fälle</a></article></main>
-<footer class="wrap"><span>Science Minesweeper · Aion Lumen</span><span>Datenstand 28.12.2026</span>
+    </section><a class="back" href="../../index.html#faelle">← Alle Fälle</a></article></main>
+<footer class="wrap"><span>Science Minesweeper · Aion Lumen</span><span>Datenstand 02.01.2027</span>
 <a href="#anfang">Nach oben ↑</a></footer><script>(() => {
   'use strict';
   const all = (selector, parent = document) => [...parent.querySelectorAll(selector)];
@@ -583,6 +646,17 @@ Direktes Quadrieren des symmetrischen Trotter-Kerns bis P = 16 auf [−5,5] mit 
     window.addEventListener('resize', shift);
     control.addEventListener('input', shift);
     shift();
+  }
+})();
+
+(() => {
+  const choices = [...document.querySelectorAll('[data-ratio]')];
+  const plots = document.querySelectorAll('[data-plot]');
+  for (const choice of choices) {
+    choice.addEventListener('click', () => {
+      for (const other of choices) other.setAttribute('aria-pressed', String(other === choice));
+      for (const fig of plots) fig.hidden = fig.dataset.plot !== choice.dataset.ratio;
+    });
   }
 })();
 </script></body></html>
