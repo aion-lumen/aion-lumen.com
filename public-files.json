@@ -325,24 +325,54 @@
     "sha256": "1ddf257a48b52379f7682a048810fe60ba40416dc5262e2e7f778b56057c45ed"
   },
   {
+    "file": "minesweeper/en/case-01/index.html",
+    "bytes": 37134,
+    "sha256": "76e1b1f4ddb842bb53b7af1b603c08a9fb16c77268d8eab1dca2adf45bd37cee"
+  },
+  {
+    "file": "minesweeper/en/case-02/index.html",
+    "bytes": 36597,
+    "sha256": "0171e8d478b4a1898dad3c1c7e4abc6dbaae0e837ce996f754c131fa679d3e9d"
+  },
+  {
     "file": "minesweeper/en/case-03/index.html",
     "bytes": 48093,
     "sha256": "118b8bea0d145543e2a05b837b558675ae34bd9285120045e59f7a620ea4d16b"
   },
   {
+    "file": "minesweeper/en/case-04/index.html",
+    "bytes": 33735,
+    "sha256": "244d6b4293d35edd7311b5bed04c46bd7884a8934a1aae9e92519fd1115e60b7"
+  },
+  {
+    "file": "minesweeper/en/case-05/index.html",
+    "bytes": 33936,
+    "sha256": "bfbb8743cb72e95aef789a95a3ada13d7e889f2d3434b12247f2c02aabc006a4"
+  },
+  {
+    "file": "minesweeper/en/case-06/index.html",
+    "bytes": 34164,
+    "sha256": "87ef4c7a62ff87bf0588724a4b794bdbbd19ec2fa5b46eb4930d41d5549dc7cc"
+  },
+  {
+    "file": "minesweeper/en/case-07/index.html",
+    "bytes": 33992,
+    "sha256": "00f077b7e7ffa737a650dc2c542a7a52d1028c218ae38cb6269aaa0b00cb62b1"
+  },
+  {
     "file": "minesweeper/en/index.html",
-    "bytes": 197026,
-    "sha256": "33ef0fdb4e21428b1b230fee58734ebcaab23195d07da0fdbaa65deb5a58ce8e"
+    "bytes": 196563,
+    "sha256": "6ff7869198e9a54aa20af639f00d7da1485bee3bea76fe4fcbf46a26a820be8f"
   },
   {
     "file": "minesweeper/faelle/2026_12_24_fall5_polaron_openpi/index.html",
-    "bytes": 56236,
-    "sha256": "afba3cf306260e311a957aef43440d2db7a8c13e0b74f356168459aa978c2400"
+    "bytes": 59001,
+    "sha256": "90cc4d49eadd7c8a5c21c06f7eaf55094d0c8c3504830ccef2c898de48969844"
   },
   {
     "file": "minesweeper/faelle/2026_12_25_fall9_csp_dealloying/index.html",
-    "bytes": 46530,
-    "sha256": "6df757d644596c3de519d4caddaf708563ac2455b001c45ac6e5a1ea0981924a"
+    "bytes": 49295,
+    "sha256": "898c8721d7f9d93c341a7ed0570e989a3854737b53368f68cd4dc55d5421ad42"
   },
   {
     "file": "minesweeper/faelle/2026_12_26_fall3_openpi_qfi/index.html",
@@ -351,23 +381,23 @@
   },
   {
     "file": "minesweeper/faelle/2026_12_31_detektor/index.html",
-    "bytes": 31011,
-    "sha256": "3fd80b0e3f544721bbda997e7b55ba1cbad27b43e70be0ee55f56ec20c1ad15c"
+    "bytes": 33751,
+    "sha256": "22fa584c7592ec2038a7a4c34a5ea984e82b732db0f9cebcb0ad38aaa957d93a"
   },
   {
     "file": "minesweeper/faelle/2026_12_31_seltene_zustaende/index.html",
-    "bytes": 31165,
-    "sha256": "45455d3839067dc6e192b66aff42713b180f2e0554ddfa41e3206b3e324fe443"
+    "bytes": 33914,
+    "sha256": "86611fbe33fe98a3502f27f858413f2846b58847bc506bf1da7558d70612c1e0"
   },
   {
     "file": "minesweeper/faelle/2026_12_31_sichtbarkeit/index.html",
-    "bytes": 31221,
-    "sha256": "dca942edf7d293171ea4f7890f822e4ce5f025c93608c963edecd5c638997b35"
+    "bytes": 33965,
+    "sha256": "8318f78c595edf5d6378e09dd8cbc78bf1b4c53efead80575117d0bac51ec1b7"
   },
   {
     "file": "minesweeper/faelle/2026_12_31_spektren/index.html",
-    "bytes": 31222,
-    "sha256": "9daa903e18474f7061bc4e794760623232d46de8ff8bed21f0e33848ffed6320"
+    "bytes": 33962,
+    "sha256": "f3bce8d53da893235b4864ecac747c913d09be9337ddf89ff76c8e31ea3cfbe6"
   },
   {
     "file": "minesweeper/faelle/2027_01_01_3d_ising_arithmetic/index.html",
